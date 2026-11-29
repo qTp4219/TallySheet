@@ -1,0 +1,6 @@
+{
+  "name": "TallySheet",
+  "description": "A fast, mobile-first vertical spreadsheet with one-tap formulas, contextual suggestions, and effortless formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
